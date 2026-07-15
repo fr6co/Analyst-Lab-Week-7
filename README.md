@@ -1,4 +1,5 @@
 Weather Data ETL Project
+
 📌 Project Overview
 This project demonstrates how to connect to the OpenWeather API, extract weather data for multiple cities, transform the data into a clean format using Pandas, and store it for future analysis. The goal is to build a structured dataset that can be used for exploratory analysis and visualization.
 
