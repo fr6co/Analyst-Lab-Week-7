@@ -89,4 +89,4 @@ Humidity Levels: Lagos had the highest humidity among the sampled cities.
 
 Weather Conditions: Each city displayed distinct weather conditions (e.g., scattered clouds, light rain, clear sky).
 
-Wind Speed: London had the strongest wind speed in the sample
+Wind Speed: London had the strongest wind speed in the sample.
